@@ -1,0 +1,17 @@
+{
+  "browser": {
+    "headless": false,
+    "disable_automation": true,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "scraping": {
+    "scroll_delay": 2.0,
+    "page_load_timeout": 30,
+    "retry_attempts": 3,
+    "retry_delay": 5
+  },
+  "output": {
+    "directory": "./output",
+    "filename_prefix": "tokopedia_products"
+  }
+}
